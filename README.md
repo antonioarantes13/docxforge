@@ -14,7 +14,7 @@ Geração e preenchimento de documentos **DOCX diretamente em XML** (lxml), com 
 ## Instalação
 
 ```bash
-pip install git+https://github.com/<usuario>/docxforge.git
+pip install git+https://github.com/antonioarantes13/docxforge.git
 ```
 
 Requer Python 3.9+ e `lxml`.

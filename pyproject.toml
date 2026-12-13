@@ -26,6 +26,10 @@ dependencies = ["lxml>=4.9"]
 [project.optional-dependencies]
 dev = ["pytest>=7"]
 
+[project.urls]
+Homepage = "https://github.com/antonioarantes13/docxforge"
+Issues = "https://github.com/antonioarantes13/docxforge/issues"
+
 [project.scripts]
 docxforge = "docxforge.cli:main"
 
